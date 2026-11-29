@@ -1,4 +1,4 @@
-import nfl_data_py as nfl
+import schedule_source as nfl
 import pandas as pd
 from os import path
 
@@ -11,7 +11,9 @@ DATA_DIR = 'data_files/'
 
 # Schedules for every season from FIRST_SEASON through the upcoming one.
 seasons = list(season_range())
-games = nfl.import_schedules(seasons)
+# The upcoming season may be unpublished between the 1 March rollover and the
+# spring schedule release; every season that has kicked off is required.
+games = nfl.import_schedules(seasons, optional=nfl.not_started(seasons))
 
 # Show a sample
 print(games.tail(15))
