@@ -1,0 +1,87 @@
+name: Schedule source validation
+
+on:
+  push:
+    branches: [fix/schedule-source-nflverse]
+  pull_request:
+    paths:
+      - schedule_source.py
+      - season_utils.py
+      - update_schedule.py
+      - create-nfl-historical.py
+      - tests/test_schedule_source.py
+      - .github/workflows/schedule-source-validation.yml
+
+permissions:
+  contents: read
+
+jobs:
+  schedule-source-py312-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install focused dependencies
+        run: python -m pip install pandas==2.3.3 pytest==9.1.1 requests==2.34.2
+      - name: Run focused offline tests
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+        run: |
+          set -o pipefail
+          mkdir -p "$RUNNER_TEMP/schedule-source"
+          python -m pytest -q -p no:cacheprovider -p tests.no_network_plugin tests/test_schedule_source.py tests/test_season_utils.py --junitxml="$RUNNER_TEMP/schedule-source/junit.xml" | tee "$RUNNER_TEMP/schedule-source/tests.log"
+      - name: Live reader and isolated script smoke
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -o pipefail
+          unset SSLKEYLOGFILE QUICLOGDIR
+          python - <<'PY' 2>&1 | tee "$RUNNER_TEMP/schedule-source/live.log"
+          import hashlib, io, json, os, platform, runpy, sys
+          from pathlib import Path
+          from unittest.mock import patch
+          import pandas as pd
+          import schedule_source as source
+          import season_utils
+          root = Path.cwd()
+          out = Path(os.environ['RUNNER_TEMP']) / 'schedule-source'
+          data = source.fetch_payload()  # Exactly one bounded fetch: at most three attempts.
+          (out / 'source.raw').write_bytes(data)
+          work = out / 'outputs'
+          work.mkdir()
+          (work / 'data_files').mkdir()
+          os.chdir(work)
+          with patch.object(source, 'fetch_payload', return_value=data):
+              for script in ('update_schedule.py', 'create-nfl-historical.py'):
+                  runpy.run_path(str(root / script), run_name='__main__')
+          season = season_utils.upcoming_or_current_season()
+          historical = pd.read_csv(work / 'data_files/nfl_games_historical.csv', sep='\t')
+          schedule = pd.read_csv(work / f'data_files/nfl_schedule_{season}.csv')
+          assert set(historical.season) == set(season_utils.season_range())
+          assert not historical.game_id.duplicated().any()
+          assert len(schedule) == len(historical[historical.season == season]) > 0
+          assert schedule.columns.tolist() == ['week', 'date', 'home_team', 'away_team', 'venue', 'status']
+          result = dict(python=sys.version, platform=platform.platform(), source_url=source.SOURCE_URL,
+                        source_sha256=hashlib.sha256(data).hexdigest(), bytes=len(data),
+                        historical_rows=len(historical), columns=len(historical.columns),
+                        season=season, schedule_rows=len(schedule), status='passed',
+                        transport='actual reader, default verified HTTPS',
+                        script_inputs='same live payload; both scripts isolated in RUNNER_TEMP')
+          (out / 'RESULT.json').write_text(json.dumps(result, indent=2))
+          print(json.dumps(result, indent=2))
+          PY
+      - name: Upload validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schedule-source-py312-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/schedule-source
+          retention-days: 14
+          if-no-files-found: warn

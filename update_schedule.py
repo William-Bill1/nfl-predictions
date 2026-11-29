@@ -1,4 +1,4 @@
-import nfl_data_py as nfl
+import schedule_source as nfl
 import pandas as pd
 from os import path
 
@@ -11,7 +11,12 @@ season_year = upcoming_or_current_season()
 
 # Fetch schedule for current season
 print(f"Fetching NFL schedule for {season_year}...")
-schedule = nfl.import_schedules([season_year])
+schedule = nfl.import_schedules([season_year], optional=nfl.not_started([season_year]))
+if schedule.empty:
+    # Between the 1 March rollover and the spring schedule release: nothing to
+    # publish yet. Never write an empty schedule over or beside the existing files.
+    print(f"The {season_year} schedule isn't published yet; existing schedule files left unchanged.")
+    raise SystemExit(0)
 print("Columns in schedule:", schedule.columns.tolist())
 
 # Select and format columns for the schedule file
