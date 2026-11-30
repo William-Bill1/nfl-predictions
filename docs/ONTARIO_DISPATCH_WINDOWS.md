@@ -582,3 +582,25 @@ These can only be confirmed on this computer after installing, or on GitHub:
 
 Both forms are safe to run repeatedly and support `-WhatIf`. GitHub's cron is
 unaffected.
+
+
+## Windows HTTPS transport
+
+On Windows the dispatcher uses `%SystemRoot%\System32\curl.exe` (Windows
+Schannel) because the local Python HTTPS reader can stall after response
+headers. Other platforms retain urllib. No new Python dependency is required.
+TLS verification stays enabled. Curl configuration files, redirects and curl's
+own retries are disabled. Responses are capped at 8 MiB and each process has a
+total timeout.
+
+Authorization and compact JSON bodies go through stdin, never process arguments
+or temporary files. TLS logging variables are removed only from the curl child
+environment. Curl stderr is not included in dispatcher errors. The existing
+client owns read retries; a dispatch POST is sent once, and an uncertain response
+still requires run-list reconciliation. Missing curl fails closed rather than
+falling back to the failing transport.
+
+A read-only public GitHub probe passed using the actual dispatcher interpreter.
+Authenticated scheduled execution and real dispatch POSTs remain untested until
+separately authorized activation. No tasks or credentials were changed during
+development.

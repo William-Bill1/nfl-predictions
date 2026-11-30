@@ -287,6 +287,9 @@ class GitHub:
                  sleep=_time.sleep):
         self._token = token
         self.base = f"{API}/repos/{owner}/{repo}"
+        if opener is None and os.name == "nt":
+            from scripts.windows_github_transport import urlopen
+            opener = urlopen
         self._open = opener or urllib.request.urlopen
         self._sleep = sleep
 
