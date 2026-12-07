@@ -1,70 +1,10 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-06T11:17:43.982130+00:00",
+    "generated_at": "2026-12-07T12:31:26.113173+00:00",
     "model_version": "1.1.0",
-    "season": "2026"
+    "season": "2026",
+    "notes": "No spread signals for 2026-12-07"
   },
-  "bets": [
-    {
-      "game_date": "2026-12-06",
-      "game_time": "13:00",
-      "game": "GB @ NO",
-      "home_team": "NO",
-      "away_team": "GB",
-      "bet_type": "Spread",
-      "pick": "NO +6",
-      "confidence": 0.59000794220353,
-      "edge": 0.0684768417250611,
-      "tier": "Strong",
-      "odds": -109,
-      "line": 6.0,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-06",
-      "game_time": "16:05",
-      "game": "MIA @ DEN",
-      "home_team": "DEN",
-      "away_team": "MIA",
-      "bet_type": "Spread",
-      "pick": "MIA +17.5",
-      "confidence": 0.5583885217389741,
-      "edge": 0.0150095263051841,
-      "tier": "Strong",
-      "odds": -119,
-      "line": 17.5,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-06",
-      "game_time": "16:25",
-      "game": "CAR @ MIN",
-      "home_team": "MIN",
-      "away_team": "CAR",
-      "bet_type": "Spread",
-      "pick": "CAR +7",
-      "confidence": 0.5894058684169879,
-      "edge": 0.0655963446074641,
-      "tier": "Strong",
-      "odds": -110,
-      "line": 7.0,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-06",
-      "game_time": "16:25",
-      "game": "BUF @ NE",
-      "home_team": "NE",
-      "away_team": "BUF",
-      "bet_type": "Spread",
-      "pick": "NE +8.5",
-      "confidence": 0.6187018893337473,
-      "edge": 0.0948923655242234,
-      "tier": "Elite",
-      "odds": -110,
-      "line": 8.5,
-      "notes": null
-    }
-  ]
+  "bets": []
 }
