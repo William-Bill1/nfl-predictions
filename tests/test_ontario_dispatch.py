@@ -399,6 +399,88 @@ class TestOutcomes:
         assert outcomes(env)[-1] == "run_not_found"
         assert ctx.now() - WED_1205 <= timedelta(minutes=12, seconds=30)
 
+    @pytest.mark.parametrize("uncertain", [False, True])
+    def test_published_capture_wins_when_run_list_is_empty(self, env, uncertain):
+        fail = {"dispatch": od.DispatchUncertain("answer lost")} if uncertain else {}
+        ctx = env.ctx(WED_1205, fail=fail)
+        def publish(gh, action):
+            if action == "dispatch":
+                env.store.capture(gh.clock(), wed_events())
+        env.gh.on_dispatch = publish
+        assert od.run(ctx, "dispatch") == od.EXIT_OK
+        assert len(env.gh.dispatched) == 1
+        assert outcomes(env)[-1] == "capture_persisted"
+        assert "run_not_found" not in outcomes(env)
+        assert "dispatch_uncertain_no_run" not in outcomes(env)
+        assert ctx.now() - WED_1205 <= timedelta(minutes=12, seconds=30)
+        assert "request-to-run identity is not established" in env.logged()[0]
+
+    @pytest.mark.parametrize("invalid", [False, True])
+    def test_final_capture_check_refuses_unusable_or_invalid(self, env, invalid):
+        ctx = env.ctx(WED_1205)
+        def publish(gh, action):
+            if action == "dispatch":
+                env.store.capture(gh.clock(), wed_events() if invalid else [])
+                if invalid:
+                    path = next(env.store.capture_dir.glob("*.json"))
+                    doc = json.loads(path.read_text())
+                    doc["usable"] = not doc["usable"]
+                    path.write_text(json.dumps(doc), encoding="utf-8")
+        env.gh.on_dispatch = publish
+        assert od.run(ctx, "dispatch") == od.EXIT_ATTENTION
+        assert len(env.gh.dispatched) == 1
+        assert outcomes(env)[-1] == "run_not_found"
+        assert "capture_persisted" not in outcomes(env)
+        fallback = env.logged()[1][-1]
+        assert fallback["capture_check_outcome"] == ("capture_invalid" if invalid else "no_run")
+        if invalid:
+            assert fallback["invalid_captures"]
+
+    @pytest.mark.parametrize("running", [False, True])
+    def test_final_capture_lookup_failure_is_not_success(self, env, running):
+        ctx = env.ctx(WED_1205)
+        def break_lookup(gh, action):
+            if action == "dispatch":
+                if running:
+                    gh.run_list.append(run_rec(98, gh.clock(), "in_progress", None))
+                gh.fail["capture_names"] = od.NetworkError("capture read unavailable")
+        env.gh.on_dispatch = break_lookup
+        with pytest.raises(od.NetworkError, match="capture read unavailable"):
+            od.run(ctx, "dispatch")
+        assert len(env.gh.dispatched) == 1
+        assert "capture_persisted" not in outcomes(env)
+
+    def test_published_capture_wins_over_still_running_candidate(self, env):
+        ctx = env.ctx(WED_1205)
+        def publish(gh, action):
+            if action == "dispatch":
+                gh.run_list.append(run_rec(99, gh.clock(), "in_progress", None))
+                env.store.capture(gh.clock(), wed_events())
+        env.gh.on_dispatch = publish
+        assert od.run(ctx, "dispatch") == od.EXIT_OK
+        assert len(env.gh.dispatched) == 1
+        assert outcomes(env)[-1] == "capture_persisted"
+        assert "run_still_running" not in outcomes(env)
+
+    @pytest.mark.parametrize("uncertain,running", [(False, False), (True, False), (False, True)])
+    def test_clock_advancing_between_reads_cannot_skip_capture_check(self, env, uncertain, running):
+        env.store.capture(WED_1205, wed_events())
+        ctx = env.ctx(WED_1205)
+        if running:
+            env.gh.run_list.append(run_rec(97, WED_1205, "in_progress", None))
+        boundary = WED_1205 + (min(od.IN_FLIGHT, ctx.wait_for_run)
+                              if uncertain else ctx.wait_for_run)
+        calls = [0]
+        early_reads = 2 if uncertain and not running else 1
+        def ticking_clock():
+            calls[0] += 1
+            return boundary + timedelta(microseconds=-1 if calls[0] <= early_reads else 1)
+        ctx.now = ticking_clock
+        assert od.follow_run(ctx, on.resolve_slot(WED_1205, "auto"), WED_1205,
+                             {}, uncertain=uncertain) == od.EXIT_OK
+        assert outcomes(env)[-1] == "capture_persisted"
+        assert env.gh.dispatched == []
+
     @pytest.mark.parametrize("runs,expected,code", [
         ([], "status_no_run", od.EXIT_ATTENTION),
         ([run_rec(5, WED_1205, conclusion="failure")], "status_run_failed", od.EXIT_ATTENTION),
