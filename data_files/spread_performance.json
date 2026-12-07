@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-23T17:01:06",
+  "generated_at": "2026-11-30T17:59:24",
   "source": "betting_recommendations_log.csv",
   "note": "Spread bets only. Profit per $100 risk at recorded odds; legacy rows assume -110 (win +90.91 / loss -100 / push 0). ROI = profit / (settled non-push bets * 100). Unresolved rows (no team recorded) are excluded from all totals.",
   "overall": {
-    "pending": 6,
+    "pending": 7,
     "unresolved": 2,
-    "settled": 85,
-    "win": 39,
-    "loss": 42,
-    "push": 4,
-    "win_rate": 0.4815,
-    "profit": -654.51,
-    "roi_pct": -8.08
+    "settled": 92,
+    "win": 42,
+    "loss": 45,
+    "push": 5,
+    "win_rate": 0.4828,
+    "profit": -681.78,
+    "roi_pct": -7.84
   },
   "by_week": [
     {
@@ -148,7 +148,19 @@
     },
     {
       "week": 12,
-      "pending": 6,
+      "pending": 0,
+      "unresolved": 0,
+      "settled": 7,
+      "win": 3,
+      "loss": 3,
+      "push": 1,
+      "win_rate": 0.5,
+      "profit": -27.27,
+      "roi_pct": -4.55
+    },
+    {
+      "week": 13,
+      "pending": 7,
       "unresolved": 0,
       "settled": 0,
       "win": 0,
@@ -161,48 +173,48 @@
   ],
   "by_tier": {
     "Elite": {
-      "pending": 2,
+      "pending": 0,
       "unresolved": 0,
-      "settled": 6,
+      "settled": 8,
       "win": 1,
-      "loss": 5,
-      "push": 0,
-      "win_rate": 0.1667,
-      "profit": -409.09,
-      "roi_pct": -68.18
+      "loss": 6,
+      "push": 1,
+      "win_rate": 0.1429,
+      "profit": -509.09,
+      "roi_pct": -72.73
     },
     "Strong": {
-      "pending": 0,
+      "pending": 2,
       "unresolved": 1,
-      "settled": 16,
+      "settled": 17,
       "win": 5,
-      "loss": 9,
+      "loss": 10,
       "push": 2,
-      "win_rate": 0.3571,
-      "profit": -445.45,
-      "roi_pct": -31.82
+      "win_rate": 0.3333,
+      "profit": -545.45,
+      "roi_pct": -36.36
     },
     "Good": {
-      "pending": 3,
+      "pending": 4,
       "unresolved": 1,
-      "settled": 42,
-      "win": 26,
-      "loss": 14,
+      "settled": 45,
+      "win": 28,
+      "loss": 15,
       "push": 2,
-      "win_rate": 0.65,
-      "profit": 963.66,
-      "roi_pct": 24.09
+      "win_rate": 0.6512,
+      "profit": 1045.48,
+      "roi_pct": 24.31
     },
     "Lean": {
       "pending": 1,
       "unresolved": 0,
-      "settled": 21,
-      "win": 7,
+      "settled": 22,
+      "win": 8,
       "loss": 14,
       "push": 0,
-      "win_rate": 0.3333,
-      "profit": -763.63,
-      "roi_pct": -36.36
+      "win_rate": 0.3636,
+      "profit": -672.72,
+      "roi_pct": -30.58
     }
   },
   "unresolved_games": [
