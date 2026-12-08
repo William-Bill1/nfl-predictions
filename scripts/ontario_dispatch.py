@@ -749,13 +749,29 @@ def follow_run(ctx: Context, slot: dict, dispatched_at: datetime, base: dict,
                            "It may be this request's run, or another dispatch's; GitHub "
                            "doesn't say. Following it as a candidate", **base)
         run = next((r for r in runs if r["id"] == run_id), None)
-        if run is None and uncertain and ctx.now() >= find_by:
+        loop_now = ctx.now()
+        capture_check = {}
+        # Run-list visibility is not publication evidence. Before ending the
+        # bounded wait, reconcile the validated capture on pinned main once.
+        ending_wait = loop_now >= deadline or (
+            run is None and uncertain and loop_now >= find_by)
+        if ending_wait and (run is None or run["status"] in ACTIVE_STATUSES):
+            outcome, info = classify(ctx, slot, run_id)
+            capture_check = {"capture_check_outcome": outcome}
+            if outcome == "capture_invalid":
+                capture_check["invalid_captures"] = info["invalid"]
+            if outcome == "capture_persisted":
+                event(ctx.log, outcome, logging.INFO, **info,
+                      note="validated capture on main; request-to-run identity is not established",
+                      **base)
+                return EXIT_OK
+        if run is None and uncertain and loop_now >= find_by:
             event(ctx.log, "dispatch_uncertain_no_run", logging.WARNING,
                   waited_minutes=(find_by - dispatched_at).total_seconds() / 60,
                   note="no candidate run appeared, so GitHub most likely did not accept the "
                        "request, though a later run can't be ruled out. It is not re-sent now; "
                        "a later trigger inside the window may dispatch again (only runs GitHub "
-                       "lists count toward the limit)", **base)
+                       "lists count toward the limit)", **capture_check, **base)
             return EXIT_ATTENTION
         if run and run["status"] in ACTIVE_STATUSES and not seen_queued:
             event(ctx.log, "run_queued", run=_run_brief(run), run_identity=CANDIDATE, **base)
@@ -767,13 +783,13 @@ def follow_run(ctx: Context, slot: dict, dispatched_at: datetime, base: dict,
                 info["run_identity"] = CANDIDATE
             event(ctx.log, outcome, logging.INFO if ok else logging.ERROR, **info, **base)
             return EXIT_OK if ok else EXIT_ATTENTION
-        if ctx.now() >= deadline:
+        if loop_now >= deadline:
             outcome = "run_not_found" if run is None else "run_still_running"
             event(ctx.log, outcome, logging.WARNING,
                   run=_run_brief(run) if run else None,
                   run_identity=CANDIDATE if run else None,
                   waited_minutes=ctx.wait_for_run.total_seconds() / 60,
-                  note="the status task reports the final outcome", **base)
+                  note="the status task reports the final outcome", **capture_check, **base)
             return EXIT_ATTENTION if run is None else EXIT_OK
         ctx.sleep(ctx.poll.total_seconds())
 

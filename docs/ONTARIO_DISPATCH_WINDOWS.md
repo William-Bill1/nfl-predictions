@@ -48,6 +48,22 @@ there were 39 Kernel-Power 507 events, and the last Power-Troubleshooter 1
 was on 2026-10-04. The network trigger retries a scheduled start that was
 skipped because the computer was offline.
 
+## Publication reconciliation at the wait limit
+
+Before reporting a missing or still-running candidate at the bounded wait
+limit (including the shorter uncertain-request wait), the dispatcher makes
+one final check for a validated, usable capture for the slot on pinned main.
+A confirmed capture is reported as `capture_persisted`, even if the run list
+is empty or still says in progress. This does not establish which dispatch
+created it. Invalid/unusable captures never count as success; read failures
+remain errors, including when a candidate still appears active: a network
+lookup failure exits with `EXIT_NETWORK`, rather than the previous
+`run_still_running` success code. Invalid-capture details accompany the
+fallback warning. A single clock reading per loop governs all wait-ending
+branches so a clock advance cannot bypass the final check. The deadline is
+unchanged, but final reads use the existing network timeouts/retries and can
+add latency after that deadline. No extra dispatch POST or polling loop is added.
+
 ## When it dispatches
 
 **Before every dispatch**, the dispatcher reads GitHub and dispatches only if
