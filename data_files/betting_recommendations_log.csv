@@ -108,3 +108,5 @@ log_date,season,week,game_id,gameday,home_team,away_team,bet_type,recommended_te
 2026-12-05 11:26:01,2026,14,2026_14_CHI_MIA,2026-12-13 00:00:00,MIA,CHI,spread,MIA,-15.5,44.5,,0.5578058525403774,0.0362747520619085,Good,,,pending,,15.5,-110.0,assumed -110 model recommendation
 2026-12-05 11:26:01,2026,14,2026_14_PIT_JAX,2026-12-14 00:00:00,JAX,PIT,spread,PIT,7.0,42.5,,0.5533740110906227,0.0364657985302362,Good,,,pending,,7.0,-110.0,assumed -110 model recommendation
 2026-12-07 12:31:18,2026,14,2026_14_NYG_SEA,2026-12-13 00:00:00,SEA,NYG,spread,NYG,7.0,40.5,,0.578660460225601,0.0503585734331482,Good,,,pending,,7.0,-110.0,assumed -110 model recommendation
+2026-12-09 15:51:07,2026,15,2026_15_SF_LAC,2026-12-17 00:00:00,LAC,SF,spread,LAC,-13.5,46.5,,0.565037044535144,0.0412275207256201,Good,,,pending,,13.5,-110.0,assumed -110 model recommendation
+2026-12-09 15:51:07,2026,15,2026_15_SEA_PHI,2026-12-19 00:00:00,PHI,SEA,spread,PHI,-7.5,40.5,,0.667839777767009,0.1286692708545666,Elite,,,pending,,7.5,-110.0,assumed -110 model recommendation
