@@ -1,10 +1,25 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-09T15:51:16.192895+00:00",
+    "generated_at": "2026-12-10T17:35:19.278769+00:00",
     "model_version": "1.1.0",
-    "season": "2026",
-    "notes": "No spread signals for 2026-12-09"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-10",
+      "game_time": "20:15",
+      "game": "MIN @ NE",
+      "home_team": "NE",
+      "away_team": "MIN",
+      "bet_type": "Spread",
+      "pick": "NE +4.5",
+      "confidence": 0.5549902673651906,
+      "edge": 0.0404271605690741,
+      "tier": "Strong",
+      "odds": -106,
+      "line": 4.5,
+      "notes": null
+    }
+  ]
 }
