@@ -1,15 +1,15 @@
 {
   "artifact": {
     "path": "nfl_games_historical_with_predictions.csv",
-    "sha256": "736aa7b316e0f5d594c0ad03a31eab4ed8462f21aba73c87b13cc97b2ab3e16c"
+    "sha256": "d3dc4706967cb36dc00fcce56414af4af85832a6406d48e7a1c800a497517d11"
   },
   "ci_run": {
     "GITHUB_RUN_ATTEMPT": "1",
-    "GITHUB_RUN_ID": "48605408122",
+    "GITHUB_RUN_ID": "48852387952",
     "GITHUB_WORKFLOW": "Nightly NFL Data Update"
   },
   "code_dirty": false,
-  "code_revision": "043c00b13d59bc6f7a381a2186be381796409d11",
+  "code_revision": "1f1e27cfe2e0162976c7d42c0819f07e67682bd4",
   "code_sha256": "56c05eac5fd1c06531053b6ad846d13d818c157c5ca9d082789b3d204a2bd6a9",
   "config": {
     "lgbm_available": true,
@@ -107,10 +107,10 @@
   },
   "config_id": "2fd0928d39e2d720",
   "data_cutoff": {
-    "gameday": "2026-12-07",
-    "games": 1886,
+    "gameday": "2026-12-10",
+    "games": 1887,
     "season": 2026,
-    "week": 13
+    "week": 14
   },
   "feature_set_id": "78024f6318f364f8",
   "features": [
@@ -123,21 +123,21 @@
     "homeTeamWinPct",
     "spread_line"
   ],
-  "generated_at": "2026-12-10T17:35:07Z",
+  "generated_at": "2026-12-11T18:57:15Z",
   "platform": {
     "python": "3.12.16"
   },
-  "run_id": "20261210T173507Z-2455cacd979e",
+  "run_id": "20261211T185715Z-43b04cefdc34",
   "schedule": {
     "path": "nfl_games_historical.csv",
-    "sha256": "190dbe6651b90781b6612cb872bf2a2bec923013783c118b2dc6cc470a49f68f"
+    "sha256": "3540011847f383706bfefd0886f863c61f8aa87d1928ab50d0ab5b5ae3070ac7"
   },
   "schema_version": 1,
-  "settled_as_of": "2026-12-10T17:34:50Z",
-  "spread_threshold": 0.5439066669156554,
+  "settled_as_of": "2026-12-11T18:56:54Z",
+  "spread_threshold": 0.5447561723791362,
   "training_cutoff": {
     "gameday": "2024-09-08",
-    "games": 1106,
+    "games": 1107,
     "season": 2024,
     "week": 1
   }
