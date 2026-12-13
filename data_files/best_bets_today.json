@@ -1,10 +1,85 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-12T17:38:00.185193+00:00",
+    "generated_at": "2026-12-13T16:56:48.918757+00:00",
     "model_version": "1.1.0",
-    "season": "2026",
-    "notes": "No spread signals for 2026-12-12"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-13",
+      "game_time": "13:00",
+      "game": "ATL @ CLE",
+      "home_team": "CLE",
+      "away_team": "ATL",
+      "bet_type": "Spread",
+      "pick": "ATL +3",
+      "confidence": 0.5693571255378369,
+      "edge": 0.0718446877268916,
+      "tier": "Strong",
+      "odds": 101,
+      "line": 3.0,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-13",
+      "game_time": "13:00",
+      "game": "CHI @ MIA",
+      "home_team": "MIA",
+      "away_team": "CHI",
+      "bet_type": "Spread",
+      "pick": "MIA +16.5",
+      "confidence": 0.570368434672577,
+      "edge": 0.0678808724835222,
+      "tier": "Strong",
+      "odds": -101,
+      "line": 16.5,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-13",
+      "game_time": "13:00",
+      "game": "DEN @ NYJ",
+      "home_team": "NYJ",
+      "away_team": "DEN",
+      "bet_type": "Spread",
+      "pick": "NYJ +3",
+      "confidence": 0.5826425391267426,
+      "edge": 0.0728386175581151,
+      "tier": "Strong",
+      "odds": -104,
+      "line": 3.0,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-13",
+      "game_time": "13:00",
+      "game": "IND @ PHI",
+      "home_team": "PHI",
+      "away_team": "IND",
+      "bet_type": "Spread",
+      "pick": "IND +3",
+      "confidence": 0.5509861864135384,
+      "edge": 0.0055316409589929,
+      "tier": "Strong",
+      "odds": -120,
+      "line": 3.0,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-13",
+      "game_time": "16:25",
+      "game": "LA @ SF",
+      "home_team": "SF",
+      "away_team": "LA",
+      "bet_type": "Spread",
+      "pick": "LA +5.5",
+      "confidence": 0.6270220589469808,
+      "edge": 0.0878515520345384,
+      "tier": "Elite",
+      "odds": -117,
+      "line": 5.5,
+      "notes": null
+    }
+  ]
 }
