@@ -1,25 +1,10 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-14T18:19:22.325767+00:00",
+    "generated_at": "2026-12-15T22:30:53.345422+00:00",
     "model_version": "1.1.0",
-    "season": "2026"
+    "season": "2026",
+    "notes": "No spread signals for 2026-12-15"
   },
-  "bets": [
-    {
-      "game_date": "2026-12-14",
-      "game_time": "20:15",
-      "game": "PIT @ JAX",
-      "home_team": "JAX",
-      "away_team": "PIT",
-      "bet_type": "Spread",
-      "pick": "PIT +6",
-      "confidence": 0.5462949984675727,
-      "edge": 0.0293867859071862,
-      "tier": "Good",
-      "odds": -107,
-      "line": 6.0,
-      "notes": null
-    }
-  ]
+  "bets": []
 }
