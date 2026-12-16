@@ -1,156 +1,156 @@
 {
-  "generated_at": "2026-12-10T02:35:20",
+  "generated_at": "2026-12-16T20:52:18",
   "source": "spread_tracker_log.csv",
   "note": "deviation_pts = a book's home-side spread minus nflverse's spread_line, in nflverse's home-favorite-positive convention. A positive per-book mean means that book systematically gives the home side more points than nflverse; mean_abs_deviation_pts is the direction-agnostic 'how far off nflverse' ranking metric.",
   "anomaly_threshold_pts": 1.5,
   "overall": {
-    "n_weeks": 13,
-    "n_games": 190,
-    "n_quotes": 3093,
+    "n_weeks": 14,
+    "n_games": 206,
+    "n_quotes": 3380,
     "per_book": {
       "betano_ca_on": {
         "book_title": "Betano (CA - ON)",
         "region": "ca",
-        "n_quotes": 190,
-        "n_with_comparison": 190,
-        "mean_deviation_pts": -0.032,
-        "mean_abs_deviation_pts": 0.274
+        "n_quotes": 206,
+        "n_with_comparison": 206,
+        "mean_deviation_pts": -0.058,
+        "mean_abs_deviation_pts": 0.282
       },
       "betmgm": {
         "book_title": "BetMGM",
         "region": "us",
-        "n_quotes": 174,
-        "n_with_comparison": 174,
-        "mean_deviation_pts": -0.072,
-        "mean_abs_deviation_pts": 0.273
+        "n_quotes": 190,
+        "n_with_comparison": 190,
+        "mean_deviation_pts": -0.089,
+        "mean_abs_deviation_pts": 0.274
       },
       "betmgm_ca_on": {
         "book_title": "BetMGM (CA - ON)",
         "region": "ca",
-        "n_quotes": 174,
-        "n_with_comparison": 174,
-        "mean_deviation_pts": -0.072,
-        "mean_abs_deviation_pts": 0.273
+        "n_quotes": 190,
+        "n_with_comparison": 190,
+        "mean_deviation_pts": -0.089,
+        "mean_abs_deviation_pts": 0.274
       },
       "betonlineag": {
         "book_title": "BetOnline.ag",
         "region": "us",
-        "n_quotes": 189,
-        "n_with_comparison": 189,
-        "mean_deviation_pts": 0.0,
-        "mean_abs_deviation_pts": 0.286
+        "n_quotes": 205,
+        "n_with_comparison": 205,
+        "mean_deviation_pts": -0.017,
+        "mean_abs_deviation_pts": 0.285
       },
       "betrivers": {
         "book_title": "BetRivers",
         "region": "us",
-        "n_quotes": 188,
-        "n_with_comparison": 188,
-        "mean_deviation_pts": -0.053,
-        "mean_abs_deviation_pts": 0.266
+        "n_quotes": 204,
+        "n_with_comparison": 204,
+        "mean_deviation_pts": -0.054,
+        "mean_abs_deviation_pts": 0.26
       },
       "betrivers_ca_on": {
         "book_title": "BetRivers (CA - ON)",
         "region": "ca",
-        "n_quotes": 189,
-        "n_with_comparison": 189,
+        "n_quotes": 205,
+        "n_with_comparison": 205,
         "mean_deviation_pts": -0.056,
-        "mean_abs_deviation_pts": 0.267
+        "mean_abs_deviation_pts": 0.261
       },
       "betus": {
         "book_title": "BetUS",
         "region": "us",
-        "n_quotes": 189,
-        "n_with_comparison": 189,
-        "mean_deviation_pts": 0.053,
-        "mean_abs_deviation_pts": 0.339
+        "n_quotes": 205,
+        "n_with_comparison": 205,
+        "mean_deviation_pts": 0.032,
+        "mean_abs_deviation_pts": 0.334
       },
       "bovada": {
         "book_title": "Bovada",
         "region": "us",
-        "n_quotes": 190,
-        "n_with_comparison": 190,
-        "mean_deviation_pts": 0.011,
-        "mean_abs_deviation_pts": 0.295
+        "n_quotes": 206,
+        "n_with_comparison": 206,
+        "mean_deviation_pts": -0.01,
+        "mean_abs_deviation_pts": 0.296
       },
       "draftkings": {
         "book_title": "DraftKings",
         "region": "us",
-        "n_quotes": 190,
-        "n_with_comparison": 190,
-        "mean_deviation_pts": -0.016,
-        "mean_abs_deviation_pts": 0.142
+        "n_quotes": 206,
+        "n_with_comparison": 206,
+        "mean_deviation_pts": -0.034,
+        "mean_abs_deviation_pts": 0.15
       },
       "fanduel": {
         "book_title": "FanDuel",
         "region": "us",
-        "n_quotes": 190,
-        "n_with_comparison": 190,
-        "mean_deviation_pts": -0.045,
+        "n_quotes": 206,
+        "n_with_comparison": 206,
+        "mean_deviation_pts": -0.061,
         "mean_abs_deviation_pts": 0.245
       },
       "lowvig": {
         "book_title": "LowVig.ag",
         "region": "us",
-        "n_quotes": 189,
-        "n_with_comparison": 189,
-        "mean_deviation_pts": -0.003,
-        "mean_abs_deviation_pts": 0.283
+        "n_quotes": 205,
+        "n_with_comparison": 205,
+        "mean_deviation_pts": -0.017,
+        "mean_abs_deviation_pts": 0.28
       },
       "miseojeu_ca_qc": {
         "book_title": "Mise-o-jeu (CA - QC)",
         "region": "ca",
-        "n_quotes": 26,
-        "n_with_comparison": 26,
-        "mean_deviation_pts": -0.135,
-        "mean_abs_deviation_pts": 0.519
+        "n_quotes": 41,
+        "n_with_comparison": 41,
+        "mean_deviation_pts": -0.11,
+        "mean_abs_deviation_pts": 0.451
       },
       "mybookieag": {
         "book_title": "MyBookie.ag",
         "region": "us",
-        "n_quotes": 188,
-        "n_with_comparison": 188,
-        "mean_deviation_pts": -0.008,
-        "mean_abs_deviation_pts": 0.237
+        "n_quotes": 204,
+        "n_with_comparison": 204,
+        "mean_deviation_pts": -0.029,
+        "mean_abs_deviation_pts": 0.24
       },
       "playalberta": {
         "book_title": "Play Alberta",
         "region": "us",
-        "n_quotes": 99,
-        "n_with_comparison": 99,
-        "mean_deviation_pts": -0.015,
-        "mean_abs_deviation_pts": 0.217
+        "n_quotes": 115,
+        "n_with_comparison": 115,
+        "mean_deviation_pts": -0.039,
+        "mean_abs_deviation_pts": 0.213
       },
       "playnow_ca": {
         "book_title": "PlayNow (CA)",
         "region": "ca",
-        "n_quotes": 175,
-        "n_with_comparison": 175,
-        "mean_deviation_pts": 0.229,
-        "mean_abs_deviation_pts": 1.783
+        "n_quotes": 191,
+        "n_with_comparison": 191,
+        "mean_deviation_pts": 0.199,
+        "mean_abs_deviation_pts": 1.66
       },
       "pointsbetca": {
         "book_title": "PointsBet (CA - ON)",
         "region": "ca",
-        "n_quotes": 190,
-        "n_with_comparison": 190,
-        "mean_deviation_pts": -0.047,
-        "mean_abs_deviation_pts": 0.289
+        "n_quotes": 206,
+        "n_with_comparison": 206,
+        "mean_deviation_pts": -0.063,
+        "mean_abs_deviation_pts": 0.286
       },
       "proline_ca_on": {
         "book_title": "PROLINE (CA - ON)",
         "region": "ca",
-        "n_quotes": 189,
-        "n_with_comparison": 189,
-        "mean_deviation_pts": -0.063,
-        "mean_abs_deviation_pts": 0.286
+        "n_quotes": 205,
+        "n_with_comparison": 205,
+        "mean_deviation_pts": -0.061,
+        "mean_abs_deviation_pts": 0.276
       },
       "sportsinteraction_ca_on": {
         "book_title": "Sports Interaction (CA - ON)",
         "region": "ca",
-        "n_quotes": 174,
-        "n_with_comparison": 174,
-        "mean_deviation_pts": -0.075,
-        "mean_abs_deviation_pts": 0.259
+        "n_quotes": 190,
+        "n_with_comparison": 190,
+        "mean_deviation_pts": -0.092,
+        "mean_abs_deviation_pts": 0.261
       }
     }
   },
@@ -1934,6 +1934,156 @@
           "n_with_comparison": 15,
           "mean_deviation_pts": 0.1,
           "mean_abs_deviation_pts": 0.433
+        }
+      }
+    },
+    {
+      "week": 15,
+      "n_games": 16,
+      "per_book": {
+        "betano_ca_on": {
+          "book_title": "Betano (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.375,
+          "mean_abs_deviation_pts": 0.375
+        },
+        "betmgm": {
+          "book_title": "BetMGM",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.281,
+          "mean_abs_deviation_pts": 0.281
+        },
+        "betmgm_ca_on": {
+          "book_title": "BetMGM (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.281,
+          "mean_abs_deviation_pts": 0.281
+        },
+        "betonlineag": {
+          "book_title": "BetOnline.ag",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.219,
+          "mean_abs_deviation_pts": 0.281
+        },
+        "betrivers": {
+          "book_title": "BetRivers",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.062,
+          "mean_abs_deviation_pts": 0.188
+        },
+        "betrivers_ca_on": {
+          "book_title": "BetRivers (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.062,
+          "mean_abs_deviation_pts": 0.188
+        },
+        "betus": {
+          "book_title": "BetUS",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.219,
+          "mean_abs_deviation_pts": 0.281
+        },
+        "bovada": {
+          "book_title": "Bovada",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.25,
+          "mean_abs_deviation_pts": 0.312
+        },
+        "draftkings": {
+          "book_title": "DraftKings",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.25,
+          "mean_abs_deviation_pts": 0.25
+        },
+        "fanduel": {
+          "book_title": "FanDuel",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.25,
+          "mean_abs_deviation_pts": 0.25
+        },
+        "lowvig": {
+          "book_title": "LowVig.ag",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.188,
+          "mean_abs_deviation_pts": 0.25
+        },
+        "miseojeu_ca_qc": {
+          "book_title": "Mise-o-jeu (CA - QC)",
+          "region": "ca",
+          "n_quotes": 15,
+          "n_with_comparison": 15,
+          "mean_deviation_pts": -0.067,
+          "mean_abs_deviation_pts": 0.333
+        },
+        "mybookieag": {
+          "book_title": "MyBookie.ag",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.281,
+          "mean_abs_deviation_pts": 0.281
+        },
+        "playalberta": {
+          "book_title": "Play Alberta",
+          "region": "us",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.188,
+          "mean_abs_deviation_pts": 0.188
+        },
+        "playnow_ca": {
+          "book_title": "PlayNow (CA)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.125,
+          "mean_abs_deviation_pts": 0.312
+        },
+        "pointsbetca": {
+          "book_title": "PointsBet (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.25,
+          "mean_abs_deviation_pts": 0.25
+        },
+        "proline_ca_on": {
+          "book_title": "PROLINE (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.031,
+          "mean_abs_deviation_pts": 0.156
+        },
+        "sportsinteraction_ca_on": {
+          "book_title": "Sports Interaction (CA - ON)",
+          "region": "ca",
+          "n_quotes": 16,
+          "n_with_comparison": 16,
+          "mean_deviation_pts": -0.281,
+          "mean_abs_deviation_pts": 0.281
         }
       }
     }
@@ -4408,6 +4558,214 @@
       "best_away_book": "betrivers",
       "best_away_book_title": "BetRivers",
       "best_away_point": 10.0
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_ATL_WAS",
+      "home_team": "WAS",
+      "away_team": "ATL",
+      "best_home_book": "betrivers",
+      "best_home_book_title": "BetRivers",
+      "best_home_point": -5.0,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": 5.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_BAL_PIT",
+      "home_team": "PIT",
+      "away_team": "BAL",
+      "best_home_book": "betus",
+      "best_home_book_title": "BetUS",
+      "best_home_point": -2.0,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": 2.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CHI_BUF",
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -2.5,
+      "best_away_book": "betonlineag",
+      "best_away_book_title": "BetOnline.ag",
+      "best_away_point": 3.0
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CIN_CAR",
+      "home_team": "CAR",
+      "away_team": "CIN",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": 3.5,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": -3.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_CLE_NYG",
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -2.5,
+      "best_away_book": "betmgm",
+      "best_away_book_title": "BetMGM",
+      "best_away_point": 3.0
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_DAL_LA",
+      "home_team": "LA",
+      "away_team": "DAL",
+      "best_home_book": "betonlineag",
+      "best_home_book_title": "BetOnline.ag",
+      "best_home_point": -3.0,
+      "best_away_book": "miseojeu_ca_qc",
+      "best_away_book_title": "Mise-o-jeu (CA - QC)",
+      "best_away_point": 4.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_DEN_LV",
+      "home_team": "LV",
+      "away_team": "DEN",
+      "best_home_book": "betmgm",
+      "best_home_book_title": "BetMGM",
+      "best_home_point": 7.0,
+      "best_away_book": "miseojeu_ca_qc",
+      "best_away_book_title": "Mise-o-jeu (CA - QC)",
+      "best_away_point": -5.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_DET_MIN",
+      "home_team": "MIN",
+      "away_team": "DET",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -3.5,
+      "best_away_book": "betrivers",
+      "best_away_book_title": "BetRivers",
+      "best_away_point": 4.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_IND_TEN",
+      "home_team": "TEN",
+      "away_team": "IND",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": 1.5,
+      "best_away_book": "betrivers",
+      "best_away_book_title": "BetRivers",
+      "best_away_point": 1.0
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_JAX_HOU",
+      "home_team": "HOU",
+      "away_team": "JAX",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -2.5,
+      "best_away_book": "miseojeu_ca_qc",
+      "best_away_book_title": "Mise-o-jeu (CA - QC)",
+      "best_away_point": 3.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "best_home_book": "mybookieag",
+      "best_home_book_title": "MyBookie.ag",
+      "best_home_point": -13.0,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": 13.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NE_KC",
+      "home_team": "KC",
+      "away_team": "NE",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -10.5,
+      "best_away_book": "betonlineag",
+      "best_away_book_title": "BetOnline.ag",
+      "best_away_point": 11.0
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NO_TB",
+      "home_team": "TB",
+      "away_team": "NO",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": -6.5,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": 6.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_NYJ_ARI",
+      "home_team": "ARI",
+      "away_team": "NYJ",
+      "best_home_book": "betano_ca_on",
+      "best_home_book_title": "Betano (CA - ON)",
+      "best_home_point": 4.5,
+      "best_away_book": "proline_ca_on",
+      "best_away_book_title": "PROLINE (CA - ON)",
+      "best_away_point": -3.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SEA_PHI",
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "best_home_book": "mybookieag",
+      "best_home_book_title": "MyBookie.ag",
+      "best_home_point": 12.0,
+      "best_away_book": "betrivers",
+      "best_away_book_title": "BetRivers",
+      "best_away_point": -10.5
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_SF_LAC",
+      "home_team": "LAC",
+      "away_team": "SF",
+      "best_home_book": "betonlineag",
+      "best_home_book_title": "BetOnline.ag",
+      "best_home_point": 11.0,
+      "best_away_book": "betano_ca_on",
+      "best_away_book_title": "Betano (CA - ON)",
+      "best_away_point": -10.5
     }
   ],
   "anomalies": [
@@ -5389,6 +5747,28 @@
       "book_home_spread": -6.0,
       "field_median_home_spread": -4.25,
       "diff_from_field_median": -1.75
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_IND_TEN",
+      "book_key": "betrivers",
+      "book_title": "BetRivers",
+      "region": "us",
+      "book_home_spread": 1.0,
+      "field_median_home_spread": -0.75,
+      "diff_from_field_median": 1.75
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "game_id": "2026_15_IND_TEN",
+      "book_key": "betrivers_ca_on",
+      "book_title": "BetRivers (CA - ON)",
+      "region": "ca",
+      "book_home_spread": 1.0,
+      "field_median_home_spread": -0.75,
+      "diff_from_field_median": 1.75
     }
   ]
 }
