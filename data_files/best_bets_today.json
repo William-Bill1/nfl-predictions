@@ -1,25 +1,10 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-17T09:08:51.872746+00:00",
+    "generated_at": "2026-12-18T09:03:56.139153+00:00",
     "model_version": "1.1.0",
-    "season": "2026"
+    "season": "2026",
+    "notes": "No spread signals for 2026-12-18"
   },
-  "bets": [
-    {
-      "game_date": "2026-12-17",
-      "game_time": "20:15",
-      "game": "SF @ LAC",
-      "home_team": "LAC",
-      "away_team": "SF",
-      "bet_type": "Spread",
-      "pick": "LAC +10.5",
-      "confidence": 0.5738676417105499,
-      "edge": 0.0500581179010261,
-      "tier": "Strong",
-      "odds": -110,
-      "line": 10.5,
-      "notes": null
-    }
-  ]
+  "bets": []
 }
