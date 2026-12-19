@@ -1,10 +1,25 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-18T09:03:56.139153+00:00",
+    "generated_at": "2026-12-19T08:52:05.764825+00:00",
     "model_version": "1.1.0",
-    "season": "2026",
-    "notes": "No spread signals for 2026-12-18"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-19",
+      "game_time": "17:00",
+      "game": "SEA @ PHI",
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "bet_type": "Spread",
+      "pick": "PHI +11.5",
+      "confidence": 0.6108024341207994,
+      "edge": 0.0847360834098989,
+      "tier": "Elite",
+      "odds": -111,
+      "line": 11.5,
+      "notes": null
+    }
+  ]
 }
