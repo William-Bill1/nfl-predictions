@@ -1,24 +1,39 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-19T08:52:05.764825+00:00",
+    "generated_at": "2026-12-20T08:57:13.722393+00:00",
     "model_version": "1.1.0",
     "season": "2026"
   },
   "bets": [
     {
-      "game_date": "2026-12-19",
-      "game_time": "17:00",
-      "game": "SEA @ PHI",
-      "home_team": "PHI",
-      "away_team": "SEA",
+      "game_date": "2026-12-20",
+      "game_time": "16:05",
+      "game": "NYJ @ ARI",
+      "home_team": "ARI",
+      "away_team": "NYJ",
       "bet_type": "Spread",
-      "pick": "PHI +11.5",
-      "confidence": 0.6108024341207994,
-      "edge": 0.0847360834098989,
+      "pick": "ARI +4.5",
+      "confidence": 0.5775677548552326,
+      "edge": 0.0630046480591161,
+      "tier": "Strong",
+      "odds": -106,
+      "line": 4.5,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-20",
+      "game_time": "20:20",
+      "game": "DET @ MIN",
+      "home_team": "MIN",
+      "away_team": "DET",
+      "bet_type": "Spread",
+      "pick": "DET +4.5",
+      "confidence": 0.622560356197248,
+      "edge": 0.0771058107427026,
       "tier": "Elite",
-      "odds": -111,
-      "line": 11.5,
+      "odds": -120,
+      "line": 4.5,
       "notes": null
     }
   ]
