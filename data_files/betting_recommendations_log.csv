@@ -123,3 +123,6 @@ log_date,season,week,game_id,gameday,home_team,away_team,bet_type,recommended_te
 2026-12-24 09:45:17,2026,17,2026_17_MIN_NYJ,2027-01-03 00:00:00,NYJ,MIN,spread,NYJ,-3.5,42.5,,0.5771228591960195,0.0649277372447999,Good,,,pending,,3.5,-110.0,assumed -110 model recommendation
 2026-12-24 09:45:17,2026,17,2026_17_LA_TB,2027-01-03 00:00:00,TB,LA,spread,TB,-4.5,42.5,,0.5693338076632741,0.0455242838537502,Good,,,pending,,4.5,-110.0,assumed -110 model recommendation
 2026-12-24 09:45:17,2026,17,2026_17_LV_ARI,2027-01-03 00:00:00,ARI,LV,spread,ARI,-3.0,45.5,,0.5654997738646671,0.0439686733861982,Good,,,pending,,3.0,-110.0,assumed -110 model recommendation
+2026-12-25 09:46:59,2026,16,2026_16_CIN_IND,2026-12-26 00:00:00,IND,CIN,spread,IND,-8.5,53.5,,0.5481950309266103,0.0133113099963777,Lean,,,pending,,8.5,-110.0,assumed -110 model recommendation
+2026-12-25 09:46:59,2026,16,2026_16_CLE_BAL,2026-12-27 00:00:00,BAL,CLE,spread,CLE,3.0,41.5,,0.5459615706599321,0.0361576490913047,Lean,,,pending,,3.0,-110.0,assumed -110 model recommendation
+2026-12-25 09:46:59,2026,17,2026_17_IND_CLE,2027-01-03 00:00:00,CLE,IND,spread,IND,6.0,40.5,,0.552520677114363,0.0309895766358941,Good,,,pending,,6.0,-110.0,assumed -110 model recommendation
