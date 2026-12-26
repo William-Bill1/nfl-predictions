@@ -1,10 +1,25 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-25T09:47:07.039982+00:00",
+    "generated_at": "2026-12-26T09:19:34.661184+00:00",
     "model_version": "1.1.0",
-    "season": "2026",
-    "notes": "No spread signals for 2026-12-25"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-26",
+      "game_time": "16:30",
+      "game": "CIN @ IND",
+      "home_team": "IND",
+      "away_team": "CIN",
+      "bet_type": "Spread",
+      "pick": "IND +8.5",
+      "confidence": 0.5538927981918785,
+      "edge": 0.039329691395762,
+      "tier": "Strong",
+      "odds": -106,
+      "line": 8.5,
+      "notes": null
+    }
+  ]
 }
