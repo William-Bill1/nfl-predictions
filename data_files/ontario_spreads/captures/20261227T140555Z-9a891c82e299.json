@@ -1,0 +1,3919 @@
+{
+ "books_requested": [
+  {
+   "jurisdiction": "CA-ON",
+   "key": "betano_ca_on",
+   "role": "ontario",
+   "title": "Betano (CA - ON)"
+  },
+  {
+   "jurisdiction": "CA-ON",
+   "key": "betmgm_ca_on",
+   "role": "ontario",
+   "title": "BetMGM (CA - ON)"
+  },
+  {
+   "jurisdiction": "CA-ON",
+   "key": "betrivers_ca_on",
+   "role": "ontario",
+   "title": "BetRivers (CA - ON)"
+  },
+  {
+   "jurisdiction": "CA-ON",
+   "key": "pointsbetca",
+   "role": "ontario",
+   "title": "PointsBet (CA - ON)"
+  },
+  {
+   "jurisdiction": "CA-ON",
+   "key": "proline_ca_on",
+   "role": "ontario",
+   "title": "PROLINE (CA - ON)"
+  },
+  {
+   "jurisdiction": "CA-ON",
+   "key": "sportsinteraction_ca_on",
+   "role": "ontario",
+   "title": "Sports Interaction (CA - ON)"
+  },
+  {
+   "jurisdiction": "US",
+   "key": "fanduel",
+   "role": "us_reference",
+   "title": "FanDuel"
+  }
+ ],
+ "captured_at": "2026-12-27T14:05:55Z",
+ "code_dirty": false,
+ "code_revision": "6e82fad36c90f1e799478c36ed487c455048bc88",
+ "conventions": {
+  "handicap": "each side's own handicap as quoted (favourite negative); home_point is the home team's, away_point the away team's",
+  "model_link": "per quote: the latest pregame model snapshot captured at or before the quote's market last_update (never later); a reference only - no model probabilities are stored here",
+  "price": "American odds",
+  "stale_after_minutes": 60.0,
+  "times": "UTC, YYYY-MM-DDTHH:MM:SSZ"
+ },
+ "coverage": {
+  "bet99_ca_on": {
+   "by_status": {},
+   "games": 0,
+   "jurisdiction": "CA-ON",
+   "note": "paid-tier coverage, not requested: no quotes exist for it in this capture (set ONTARIO_SPREADS_INCLUDE_BET99=1 on a paid plan)",
+   "requested": false,
+   "role": "ontario_paid_tier"
+  },
+  "betano_ca_on": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  },
+  "betmgm_ca_on": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  },
+  "betrivers_ca_on": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  },
+  "fanduel": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "US",
+   "note": "FanDuel US reference - NOT FanDuel Ontario",
+   "requested": true,
+   "role": "us_reference"
+  },
+  "pointsbetca": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  },
+  "proline_ca_on": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  },
+  "sportsinteraction_ca_on": {
+   "by_status": {
+    "quoted": 10
+   },
+   "games": 10,
+   "jurisdiction": "CA-ON",
+   "note": null,
+   "requested": true,
+   "role": "ontario"
+  }
+ },
+ "excluded_games": [
+  {
+   "away_team": "BUF",
+   "game_id": "2026_16_BUF_DEN",
+   "home_team": "DEN",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  },
+  {
+   "away_team": "CIN",
+   "game_id": "2026_16_CIN_IND",
+   "home_team": "IND",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  },
+  {
+   "away_team": "GB",
+   "game_id": "2026_16_GB_CHI",
+   "home_team": "CHI",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  },
+  {
+   "away_team": "HOU",
+   "game_id": "2026_16_HOU_PHI",
+   "home_team": "PHI",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  },
+  {
+   "away_team": "LA",
+   "game_id": "2026_16_LA_SEA",
+   "home_team": "SEA",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  },
+  {
+   "away_team": "WAS",
+   "game_id": "2026_16_WAS_MIN",
+   "home_team": "MIN",
+   "kickoff_utc": null,
+   "reason": "completed",
+   "season": 2026,
+   "week": 16
+  }
+ ],
+ "games": [
+  {
+   "away_team": "ARI",
+   "game_id": "2026_16_ARI_NO",
+   "home_team": "NO",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": 6.5,
+     "away_price": 100,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": -6.5,
+     "home_price": -128,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": 7.0,
+     "away_price": -105,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": -7.0,
+     "home_price": -112,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 6.5,
+     "away_price": -110,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": -6.5,
+     "home_price": -112,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": 7.5,
+     "away_price": -120,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": -7.5,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 6.5,
+     "away_price": -124,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": -6.5,
+     "home_price": -125,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 7.0,
+     "away_price": -105,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": -7.0,
+     "home_price": -112,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 7.0,
+     "away_price": -110,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": -7.0,
+     "home_price": -110,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "CAR",
+   "game_id": "2026_16_CAR_PIT",
+   "home_team": "PIT",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "74cb0e112d069cdbda1671ae85531f43",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": -2.5,
+     "away_price": -125,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": 2.5,
+     "home_price": -105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": -2.5,
+     "away_price": -118,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": 2.5,
+     "home_price": -102,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -2.5,
+     "away_price": -120,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": 2.5,
+     "home_price": -104,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": -2.5,
+     "away_price": -120,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": 2.5,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -2.5,
+     "away_price": -134,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": 2.5,
+     "home_price": -117,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -2.5,
+     "away_price": -118,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": 2.5,
+     "home_price": -102,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -2.5,
+     "away_price": -120,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": 2.5,
+     "home_price": 100,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "CLE",
+   "game_id": "2026_16_CLE_BAL",
+   "home_team": "BAL",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "0f23afce92c2f0af28973c0a7533763e",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": 2.5,
+     "away_price": 102,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": -2.5,
+     "home_price": -133,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": 3.0,
+     "away_price": -110,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": -3.0,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 3.0,
+     "away_price": -109,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": -3.0,
+     "home_price": -113,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": 3.5,
+     "away_price": -125,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": -3.5,
+     "home_price": 105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 3.5,
+     "away_price": -148,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": -3.5,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 3.0,
+     "away_price": -110,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": -3.0,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 3.0,
+     "away_price": -112,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": -3.0,
+     "home_price": -108,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "LAC",
+   "game_id": "2026_16_LAC_MIA",
+   "home_team": "MIA",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": -4.5,
+     "away_price": -110,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": 4.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": -4.0,
+     "away_price": -112,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": 4.0,
+     "home_price": -105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -4.0,
+     "away_price": -118,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": 4.0,
+     "home_price": -113,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": -4.5,
+     "away_price": -110,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": 4.5,
+     "home_price": -110,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -4.5,
+     "away_price": -120,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": 4.5,
+     "home_price": -130,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -4.0,
+     "away_price": -112,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": 4.0,
+     "home_price": -105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -3.5,
+     "away_price": -120,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": 3.5,
+     "home_price": 100,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "NE",
+   "game_id": "2026_16_NE_NYJ",
+   "home_team": "NYJ",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "669a7b568c2a64f9a136dadb0eda1da8",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": 2.5,
+     "away_price": -108,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": -2.5,
+     "home_price": -125,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": 2.5,
+     "away_price": -105,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": -2.5,
+     "home_price": -115,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 2.5,
+     "away_price": -104,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": -2.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": 2.5,
+     "away_price": -105,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": -2.5,
+     "home_price": -115,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 2.5,
+     "away_price": -115,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": -2.5,
+     "home_price": -136,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 2.5,
+     "away_price": -105,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": -2.5,
+     "home_price": -115,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 2.5,
+     "away_price": -105,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": -2.5,
+     "home_price": -115,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "TB",
+   "game_id": "2026_16_TB_ATL",
+   "home_team": "ATL",
+   "kickoff_utc": "2026-12-27T18:00:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T18:00:00Z",
+   "provider_event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": -3.5,
+     "away_price": -111,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": 3.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": -3.5,
+     "away_price": -102,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": 3.5,
+     "home_price": -118,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -3.0,
+     "away_price": -117,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": 3.0,
+     "home_price": -114,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": -3.5,
+     "away_price": -105,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": 3.5,
+     "home_price": -115,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -3.5,
+     "away_price": -107,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": 3.5,
+     "home_price": -148,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -3.5,
+     "away_price": -102,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": 3.5,
+     "home_price": -118,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -3.5,
+     "away_price": -105,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": 3.5,
+     "home_price": -115,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "TEN",
+   "game_id": "2026_16_TEN_LV",
+   "home_team": "LV",
+   "kickoff_utc": "2026-12-27T21:05:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T21:05:00Z",
+   "provider_event_id": "29425f5c68826d615277cf9be2b82e00",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": 2.5,
+     "away_price": 102,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": -2.5,
+     "home_price": -125,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": 3.0,
+     "away_price": -115,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": -3.0,
+     "home_price": -102,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 3.0,
+     "away_price": -118,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": -3.0,
+     "home_price": -112,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": 2.5,
+     "away_price": 100,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": -2.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 2.5,
+     "away_price": -106,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": -2.5,
+     "home_price": -148,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 3.0,
+     "away_price": -115,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": -3.0,
+     "home_price": -102,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 3.0,
+     "away_price": -112,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": -3.0,
+     "home_price": -108,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "SF",
+   "game_id": "2026_16_SF_KC",
+   "home_team": "KC",
+   "kickoff_utc": "2026-12-27T21:25:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-27T21:25:00Z",
+   "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": -2.5,
+     "away_price": -125,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": 2.5,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": -2.5,
+     "away_price": -118,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": 2.5,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -2.5,
+     "away_price": -117,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": 2.5,
+     "home_price": -105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": -2.5,
+     "away_price": -115,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": 2.5,
+     "home_price": -105,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -2.5,
+     "away_price": -132,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": 2.5,
+     "home_price": -117,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -2.5,
+     "away_price": -118,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": 2.5,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -2.5,
+     "away_price": -120,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": 2.5,
+     "home_price": 100,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "JAX",
+   "game_id": "2026_16_JAX_DAL",
+   "home_team": "DAL",
+   "kickoff_utc": "2026-12-28T01:20:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-28T01:20:00Z",
+   "provider_event_id": "b1c4ec04c3398a9efa25492000858384",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": -3.5,
+     "away_price": 100,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": 3.5,
+     "home_price": -122,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": -3.0,
+     "away_price": -120,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": 3.0,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -3.5,
+     "away_price": -106,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": 3.5,
+     "home_price": -115,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": -3.5,
+     "away_price": 100,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": 3.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -3.5,
+     "away_price": -118,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": 3.5,
+     "home_price": -130,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": -3.0,
+     "away_price": -120,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": 3.0,
+     "home_price": 100,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": -3.5,
+     "away_price": 100,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": 3.5,
+     "home_price": -120,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  },
+  {
+   "away_team": "NYG",
+   "game_id": "2026_16_NYG_DET",
+   "home_team": "DET",
+   "kickoff_utc": "2026-12-29T01:15:00Z",
+   "match_problem": null,
+   "orientation": "same",
+   "provider_commence_time": "2026-12-29T01:15:00Z",
+   "provider_event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "quotes": [
+    {
+     "age_minutes": 0.6,
+     "away_point": 5.5,
+     "away_price": -108,
+     "book_key": "betano_ca_on",
+     "book_title": "Betano (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:19Z",
+     "home_point": -5.5,
+     "home_price": -122,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:19Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:19Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.0,
+     "away_point": 6.0,
+     "away_price": -110,
+     "book_key": "betmgm_ca_on",
+     "book_title": "BetMGM (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:54Z",
+     "home_point": -6.0,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:54Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:54Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 6.0,
+     "away_price": -109,
+     "book_key": "betrivers_ca_on",
+     "book_title": "BetRivers (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:41Z",
+     "home_point": -6.0,
+     "home_price": -112,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.8,
+     "away_point": 5.5,
+     "away_price": 100,
+     "book_key": "pointsbetca",
+     "book_title": "PointsBet (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:05Z",
+     "home_point": -5.5,
+     "home_price": -120,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:05Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:05Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 6.0,
+     "away_price": -122,
+     "book_key": "proline_ca_on",
+     "book_title": "PROLINE (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:12Z",
+     "home_point": -6.0,
+     "home_price": -125,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:12Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:12Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.3,
+     "away_point": 6.0,
+     "away_price": -110,
+     "book_key": "sportsinteraction_ca_on",
+     "book_title": "Sports Interaction (CA - ON)",
+     "bookmaker_last_update": "2026-12-27T14:05:40Z",
+     "home_point": -6.0,
+     "home_price": -108,
+     "jurisdiction": "CA-ON",
+     "market_last_update": "2026-12-27T14:05:40Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:40Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "ontario",
+     "source": "the_odds_api",
+     "status": "quoted"
+    },
+    {
+     "age_minutes": 0.7,
+     "away_point": 5.5,
+     "away_price": -105,
+     "book_key": "fanduel",
+     "book_title": "FanDuel",
+     "bookmaker_last_update": "2026-12-27T14:05:15Z",
+     "home_point": -5.5,
+     "home_price": -115,
+     "jurisdiction": "US",
+     "market_last_update": "2026-12-27T14:05:14Z",
+     "model_snapshot": {
+      "as_of": "2026-12-27T14:05:14Z",
+      "basis": "market_last_update",
+      "captured_at": "2026-12-27T09:44:30Z",
+      "file": "20261227T094430Z-7db726aa1099.json",
+      "payload_sha256": "c15743cc8def76cf614c0a8c67be6d87c6df61fde8a1f7869d63fb5c5468a35b",
+      "prediction_status": "predicted",
+      "run_id": "20261227T094430Z-7db726aa1099",
+      "status": "linked"
+     },
+     "problem": null,
+     "role": "us_reference",
+     "source": "the_odds_api",
+     "status": "quoted"
+    }
+   ],
+   "season": 2026,
+   "unrequested_books": [],
+   "week": 16
+  }
+ ],
+ "kind": "ontario_spread_capture",
+ "not_ontario": {
+  "playnow_ca": "PlayNow (CA) - British Columbia, not Ontario"
+ },
+ "payload_sha256": "fd1233683d331c16e51c032f7a42c0edf568c2c7bb16d3257ce2ac33cee9f8f8",
+ "provider_response": [
+  {
+   "away_team": "Arizona Cardinals",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 7.0,
+         "price": -110
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -7.0,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 6.5,
+         "price": 100
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -6.5,
+         "price": -128
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 6.5,
+         "price": -124
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -6.5,
+         "price": -125
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 6.5,
+         "price": -110
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -6.5,
+         "price": -112
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 7.5,
+         "price": -120
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -7.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 7.0,
+         "price": -105
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -7.0,
+         "price": -112
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "point": 7.0,
+         "price": -105
+        },
+        {
+         "name": "New Orleans Saints",
+         "point": -7.0,
+         "price": -112
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "New Orleans Saints",
+   "id": "8fd00347b6d77ce384d83cba814430d7",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Tampa Bay Buccaneers",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -115
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -120
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -111
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.0,
+         "price": -114
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.0,
+         "price": -117
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -148
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -107
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -115
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -118
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -102
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "point": 3.5,
+         "price": -118
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "point": -3.5,
+         "price": -102
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "Atlanta Falcons",
+   "id": "bd13d00f06ad222b0a1b6ea4d0add763",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Cleveland Browns",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.0,
+         "price": -108
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.0,
+         "price": -112
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -2.5,
+         "price": -133
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 2.5,
+         "price": 102
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.5,
+         "price": -108
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.5,
+         "price": -148
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.0,
+         "price": -113
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.0,
+         "price": -109
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.5,
+         "price": 105
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.5,
+         "price": -125
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.0,
+         "price": -108
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.0,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "point": -3.0,
+         "price": -108
+        },
+        {
+         "name": "Cleveland Browns",
+         "point": 3.0,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "Baltimore Ravens",
+   "id": "0f23afce92c2f0af28973c0a7533763e",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Carolina Panthers",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -120
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -125
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -120
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": -104
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -134
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": -117
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -120
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -118
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": -102
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "point": -2.5,
+         "price": -118
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "point": 2.5,
+         "price": -102
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "Pittsburgh Steelers",
+   "id": "74cb0e112d069cdbda1671ae85531f43",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Los Angeles Chargers",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -3.5,
+         "price": -120
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 3.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.5,
+         "price": -110
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.5,
+         "price": -120
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.0,
+         "price": -118
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.0,
+         "price": -113
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.5,
+         "price": -120
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.5,
+         "price": -130
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.5,
+         "price": -110
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.5,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.0,
+         "price": -112
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.0,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "point": -4.0,
+         "price": -112
+        },
+        {
+         "name": "Miami Dolphins",
+         "point": 4.0,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "Miami Dolphins",
+   "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "New England Patriots",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -108
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -125
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -104
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -120
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -115
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -136
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "New England Patriots",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "New York Jets",
+         "point": -2.5,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T18:00:00Z",
+   "home_team": "New York Jets",
+   "id": "669a7b568c2a64f9a136dadb0eda1da8",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Tennessee Titans",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -3.0,
+         "price": -108
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 3.0,
+         "price": -112
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -2.5,
+         "price": -125
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 2.5,
+         "price": 102
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -3.0,
+         "price": -112
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 3.0,
+         "price": -118
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -2.5,
+         "price": -148
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 2.5,
+         "price": -106
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -2.5,
+         "price": -120
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 2.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -3.0,
+         "price": -102
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 3.0,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "point": -3.0,
+         "price": -102
+        },
+        {
+         "name": "Tennessee Titans",
+         "point": 3.0,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T21:05:00Z",
+   "home_team": "Las Vegas Raiders",
+   "id": "29425f5c68826d615277cf9be2b82e00",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "San Francisco 49ers",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": 100
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -120
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": -108
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -125
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": -117
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -132
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -117
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": -105
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -115
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": 100
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -118
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Kansas City Chiefs",
+         "point": 2.5,
+         "price": 100
+        },
+        {
+         "name": "San Francisco 49ers",
+         "point": -2.5,
+         "price": -118
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-27T21:25:00Z",
+   "home_team": "Kansas City Chiefs",
+   "id": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "Jacksonville Jaguars",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.5,
+         "price": -120
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.5,
+         "price": -122
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.5,
+         "price": -130
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.5,
+         "price": -118
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.5,
+         "price": -115
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.5,
+         "price": -106
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.5,
+         "price": -120
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.0,
+         "price": 100
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.0,
+         "price": -120
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "point": 3.0,
+         "price": 100
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "point": -3.0,
+         "price": -120
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-28T01:20:00Z",
+   "home_team": "Dallas Cowboys",
+   "id": "b1c4ec04c3398a9efa25492000858384",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  },
+  {
+   "away_team": "New York Giants",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "last_update": "2026-12-27T14:05:15Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:14Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -5.5,
+         "price": -115
+        },
+        {
+         "name": "New York Giants",
+         "point": 5.5,
+         "price": -105
+        }
+       ]
+      }
+     ],
+     "title": "FanDuel"
+    },
+    {
+     "key": "betano_ca_on",
+     "last_update": "2026-12-27T14:05:19Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:19Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -5.5,
+         "price": -122
+        },
+        {
+         "name": "New York Giants",
+         "point": 5.5,
+         "price": -108
+        }
+       ]
+      }
+     ],
+     "title": "Betano (CA - ON)"
+    },
+    {
+     "key": "proline_ca_on",
+     "last_update": "2026-12-27T14:05:12Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:12Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -6.0,
+         "price": -125
+        },
+        {
+         "name": "New York Giants",
+         "point": 6.0,
+         "price": -122
+        }
+       ]
+      }
+     ],
+     "title": "PROLINE (CA - ON)"
+    },
+    {
+     "key": "betrivers_ca_on",
+     "last_update": "2026-12-27T14:05:41Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -6.0,
+         "price": -112
+        },
+        {
+         "name": "New York Giants",
+         "point": 6.0,
+         "price": -109
+        }
+       ]
+      }
+     ],
+     "title": "BetRivers (CA - ON)"
+    },
+    {
+     "key": "pointsbetca",
+     "last_update": "2026-12-27T14:05:05Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:05Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -5.5,
+         "price": -120
+        },
+        {
+         "name": "New York Giants",
+         "point": 5.5,
+         "price": 100
+        }
+       ]
+      }
+     ],
+     "title": "PointsBet (CA - ON)"
+    },
+    {
+     "key": "sportsinteraction_ca_on",
+     "last_update": "2026-12-27T14:05:40Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:40Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -6.0,
+         "price": -108
+        },
+        {
+         "name": "New York Giants",
+         "point": 6.0,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "Sports Interaction (CA - ON)"
+    },
+    {
+     "key": "betmgm_ca_on",
+     "last_update": "2026-12-27T14:05:54Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-27T14:05:54Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "point": -6.0,
+         "price": -108
+        },
+        {
+         "name": "New York Giants",
+         "point": 6.0,
+         "price": -110
+        }
+       ]
+      }
+     ],
+     "title": "BetMGM (CA - ON)"
+    }
+   ],
+   "commence_time": "2026-12-29T01:15:00Z",
+   "home_team": "Detroit Lions",
+   "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL"
+  }
+ ],
+ "received_at": "2026-12-27T14:05:55Z",
+ "request": {
+  "credit_reserve": 20,
+  "credits_before": 486,
+  "endpoint": "/sports/americanfootball_nfl/odds",
+  "estimated_cost": 1,
+  "http_status": 200,
+  "params": {
+   "bookmakers": "betano_ca_on,betmgm_ca_on,betrivers_ca_on,pointsbetca,proline_ca_on,sportsinteraction_ca_on,fanduel",
+   "commenceTimeFrom": "2026-12-27T14:05:55Z",
+   "commenceTimeTo": "2026-12-29T02:15:00Z",
+   "dateFormat": "iso",
+   "markets": "spreads",
+   "oddsFormat": "american"
+  },
+  "usage": {
+   "x-requests-last": 1,
+   "x-requests-remaining": 485,
+   "x-requests-used": 15
+  }
+ },
+ "run_id": "20261227T140555Z-9a891c82e299",
+ "schedule": {
+  "path": "nfl_games_historical.csv",
+  "sha256": "7950b9b88c74480b111adef1b0ab94a8c1b6adfce50dd2f5272247c544443421"
+ },
+ "schema_version": 1,
+ "slot": {
+  "delay_minutes": 5.9,
+  "intended_local": "2026-12-27T09:00:00-05:00",
+  "intended_utc": "2026-12-27T14:00:00Z",
+  "name": "sunday_morning",
+  "slot_id": "2026-12-27_sunday_morning",
+  "status": "on_time",
+  "timezone": "America/Toronto"
+ },
+ "unmatched_provider_events": [],
+ "usable": true
+}
