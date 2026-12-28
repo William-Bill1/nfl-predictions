@@ -1,70 +1,10 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-27T09:44:41.127483+00:00",
+    "generated_at": "2026-12-28T10:44:29.556391+00:00",
     "model_version": "1.1.0",
-    "season": "2026"
+    "season": "2026",
+    "notes": "No spread signals for 2026-12-28"
   },
-  "bets": [
-    {
-      "game_date": "2026-12-27",
-      "game_time": "13:00",
-      "game": "CLE @ BAL",
-      "home_team": "BAL",
-      "away_team": "CLE",
-      "bet_type": "Spread",
-      "pick": "CLE +3",
-      "confidence": 0.5541543359474664,
-      "edge": 0.0303448121379426,
-      "tier": "Strong",
-      "odds": -110,
-      "line": 3.0,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-27",
-      "game_time": "13:00",
-      "game": "LAC @ MIA",
-      "home_team": "MIA",
-      "away_team": "LAC",
-      "bet_type": "Spread",
-      "pick": "MIA +4.5",
-      "confidence": 0.5689855570669339,
-      "edge": 0.0362752766931021,
-      "tier": "Strong",
-      "odds": -114,
-      "line": 4.5,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-27",
-      "game_time": "13:00",
-      "game": "NE @ NYJ",
-      "home_team": "NYJ",
-      "away_team": "NE",
-      "bet_type": "Spread",
-      "pick": "NE +2.5",
-      "confidence": 0.571299140705099,
-      "edge": 0.0567360339089825,
-      "tier": "Strong",
-      "odds": -106,
-      "line": 2.5,
-      "notes": null
-    },
-    {
-      "game_date": "2026-12-27",
-      "game_time": "16:25",
-      "game": "SF @ KC",
-      "home_team": "KC",
-      "away_team": "SF",
-      "bet_type": "Spread",
-      "pick": "KC +3",
-      "confidence": 0.5856971050119469,
-      "edge": 0.0444127013422221,
-      "tier": "Strong",
-      "odds": -118,
-      "line": 3.0,
-      "notes": null
-    }
-  ]
+  "bets": []
 }
