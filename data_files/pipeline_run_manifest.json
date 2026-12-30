@@ -1,15 +1,15 @@
 {
   "artifact": {
     "path": "nfl_games_historical_with_predictions.csv",
-    "sha256": "0390552bf8ef39cab30fc750bc824d65a4f373758641024e1e47b371194347ce"
+    "sha256": "ebf009043474c5b345f5324c242347b71802a1118fc18425fae223bc009cde85"
   },
   "ci_run": {
     "GITHUB_RUN_ATTEMPT": "1",
-    "GITHUB_RUN_ID": "52499376768",
+    "GITHUB_RUN_ID": "52727954710",
     "GITHUB_WORKFLOW": "Nightly NFL Data Update"
   },
   "code_dirty": false,
-  "code_revision": "21096cca0a1db3c5ffe9eb758b86692a08278ac9",
+  "code_revision": "383705f29ab9f74df1c9fb03f808f201ccb8c2f1",
   "code_sha256": "56c05eac5fd1c06531053b6ad846d13d818c157c5ca9d082789b3d204a2bd6a9",
   "config": {
     "lgbm_available": true,
@@ -123,17 +123,17 @@
     "homeTeamWinPct",
     "spread_line"
   ],
-  "generated_at": "2026-12-29T10:20:52Z",
+  "generated_at": "2026-12-30T10:11:57Z",
   "platform": {
     "python": "3.12.16"
   },
-  "run_id": "20261229T102052Z-cbc374d9ef69",
+  "run_id": "20261230T101157Z-4421cc7a0bc2",
   "schedule": {
     "path": "nfl_games_historical.csv",
-    "sha256": "f961b32681f1be62a5b266baa63266f5008ab013b4eeda2ad35c1cff685a5434"
+    "sha256": "aa6bd5d41eaf83160facd65f7f34bbee2b0352f388062d6dde93d472ea0419df"
   },
   "schema_version": 1,
-  "settled_as_of": "2026-12-29T10:20:30Z",
+  "settled_as_of": "2026-12-30T10:11:44Z",
   "spread_threshold": 0.5441180530281378,
   "training_cutoff": {
     "gameday": "2024-09-22",
