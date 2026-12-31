@@ -1,10 +1,10 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-30T10:12:06.589396+00:00",
+    "generated_at": "2026-12-31T10:03:21.068904+00:00",
     "model_version": "1.1.0",
     "season": "2026",
-    "notes": "No spread signals for 2026-12-30"
+    "notes": "No spread signals for 2026-12-31"
   },
   "bets": []
 }
